@@ -3,16 +3,15 @@ img {
 }
 
 body {
-    width: 1100px;
-
-    text-align: center;
-    justify-content: center;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     color: purple;
     background-color: rgb(43, 49, 49);
 }
 
 .page {
+    width: 1200px;
+    text-align: center;
+    margin: auto;
     background-color: azure;
     border: 0px;
     padding-top: 0px;
@@ -27,5 +26,4 @@ h2 {
     padding-top: 200px;
 }
 
-/* Random code that i found to hide the scroll bar thingy */
 ::-webkit-scrollbar { display: none; }
